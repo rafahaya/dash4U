@@ -6,11 +6,14 @@
 
 A local-first project dashboard with a drag-and-drop board, project detail views, and two-way GitHub issue sync.
 
+> **Built for study, shared as a base.** dash4U started as a learning project and is open-source so you can study it, fork it, or use it as a starting point for your own dashboard.
+
 [![React](https://img.shields.io/badge/React-19-101115?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev)
 [![Vite](https://img.shields.io/badge/Vite-8-101115?style=flat-square&logo=vite&logoColor=FFD62E)](https://vite.dev)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-101115?style=flat-square&logo=tailwindcss&logoColor=38BDF8)](https://tailwindcss.com)
 [![GitHub sync](https://img.shields.io/badge/GitHub-two--way_sync-c9f45b?style=flat-square&logo=github&logoColor=101115)](#github-sync)
 [![Local-first](https://img.shields.io/badge/data-local--first-c9f45b?style=flat-square)](#data--privacy)
+[![License: MIT](https://img.shields.io/badge/license-MIT-c9f45b?style=flat-square)](LICENSE)
 
 <img src="docs/screenshots/overview.png" alt="dash4U overview" width="920" />
 
@@ -133,6 +136,14 @@ src/
 | `npm run dev` | Start the Vite dev server on port 5173 |
 | `npm run build` | Build the production bundle into `dist/` |
 | `npm run preview` | Preview the production build locally |
+
+## License
+
+dash4U is open-source under the [MIT License](LICENSE).
+
+You are free to use, copy, modify, merge, publish, distribute, sublicense and sell copies of this software, as long as the copyright and permission notices are kept. The software is provided **"as is"**, without warranty of any kind.
+
+Copyright © 2026 Rafael Hayafuzi.
 
 ---
 
